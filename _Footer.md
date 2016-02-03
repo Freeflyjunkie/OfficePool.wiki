@@ -1,1 +1,1 @@
-![](http://dalanel.files.wordpress.com/2013/11/funny-pissed-computer-animated-gif.gif)
+![](http://media.giphy.com/media/3oEduI0OFVIaFIqolW/giphy.gif)
