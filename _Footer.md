@@ -1,1 +1,1 @@
-![](http://www.ourspacer.com/images/graphics/compliments/you're-so-smart.gif)
+![](http://dalanel.files.wordpress.com/2013/11/funny-pissed-computer-animated-gif.gif)
