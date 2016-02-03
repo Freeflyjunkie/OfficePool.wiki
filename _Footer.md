@@ -1,1 +1,1 @@
-![](http://www.robarts.ca/tps/images/footer5.jpg)
+![](http://www.ourspacer.com/images/graphics/compliments/you're-so-smart.gif)
